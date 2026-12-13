@@ -3,4 +3,5 @@
 @media (min-width: 700px) { .landing { width: 100%; max-width: none; }.hero-section, .content-section, .closing { padding-left: max(24px, calc((100vw - 880px) / 2)); padding-right: max(24px, calc((100vw - 880px) / 2)); }.hero-section { min-height: 620px; }.hero-copy { max-width: 560px; }.hero-shape { left: calc(50% + 220px); right: auto; }.problem-grid, .benefit-grid { grid-template-columns: repeat(3, 1fr); }.content-section h2 { max-width: 560px; } }
 .hero-copy > .button, .closing > .button { width: 100%; }
 @media (max-width: 699px) { .hero-shape { display: none; } }
+@media (max-width: 699px) { .hero-section { min-height: 0; } }
 .hero-shape { bottom: 230px; }
